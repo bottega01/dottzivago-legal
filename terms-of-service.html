@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termini d'uso — Dott. Zivago</title>
+<meta name="description" content="Termini d'uso di Dott. Zivago, un'app di bottega01.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.bottega01.com/dottzivago-legal/terms-of-service.html">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<style>
+  /* --------------------------------------------------------------
+     VARIABILI DELL'APP — generate da themes.json con build.py.
+     Non modificare qui: cambia themes.json e rigenera.
+     -------------------------------------------------------------- */
+  :root{
+    --accent:#1D6F55;
+    --ink:#12302B;
+    --paper:#F6F2EA;
+    --muted:#586863;
+    --line:rgba(18,48,43,.18);
+    --tint:rgba(18,48,43,.045);
+    --link-line:rgba(29,111,85,.35);
+  }
+
+  /* Caratteri serviti dal sito: stesso dominio, un file per tutte le app. */
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2")}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  /* Testo che segue le dimensioni scelte in iOS (anche nel browser dell'app):
+     la radice prende il corpo di sistema, tutto il resto è in rem. */
+  html{font-size:17px;-webkit-text-size-adjust:100%}
+  @supports (font:-apple-system-body){html{font:-apple-system-body}}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+    font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word}
+  .wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,72px) clamp(20px,5vw,32px) 96px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding-bottom:22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .brand{font-weight:600;font-size:.88rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+  .brand sup{color:var(--accent);font-size:.62em;font-weight:500;vertical-align:super}
+  .doc{font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--muted)}
+
+  h1{font-size:max(1.3rem,clamp(30px,5.5vw,46px));hyphens:auto;line-height:1.08;letter-spacing:-.03em;
+    font-weight:600;margin:clamp(38px,6vw,64px) 0 10px}
+  .app{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--accent)}
+  .updated{color:var(--muted);font-size:.82rem;margin-top:14px;
+    padding-bottom:clamp(28px,4vw,44px);border-bottom:1px solid var(--line)}
+
+  h2{font-size:1.18rem;hyphens:auto;font-weight:600;letter-spacing:-.015em;
+    margin:clamp(34px,4.5vw,52px) 0 12px;scroll-margin-top:24px}
+  h3{font-size:1.06rem;font-weight:600;margin:26px 0 8px}
+  p{margin:0 0 14px;max-width:66ch}
+  ul,ol{margin:0 0 16px;padding-left:22px;max-width:66ch}
+  li{margin-bottom:7px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--link-line)}
+  a:hover{border-bottom-color:var(--accent)}
+  strong{font-weight:600}
+
+  .box{background:var(--tint);border-left:2px solid var(--accent);
+    padding:18px 20px;margin:24px 0}
+  .box p:last-child{margin-bottom:0}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.88rem}
+  th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;font-size:.76rem;letter-spacing:.02em}
+
+  .foot{margin-top:clamp(48px,7vw,80px);padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:.76rem;color:var(--muted)}
+  .foot a{color:var(--muted);border-bottom-color:var(--line)}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+
+  @media print{body{background:#fff} .top,.foot nav{display:none}}
+
+  /* Segnaposto ancora da compilare: evidenziati, e una pagina che li contiene
+     non è pubblicabile (build.py lo segnala). */
+  .ph{background:#FFF1B8;color:#171715;padding:0 3px;border-radius:2px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="https://www.bottega01.com/">bottega<sup>01</sup></a>
+    <span class="doc">Termini d'uso</span>
+  </header>
+
+  <p class="app" style="margin-top:clamp(38px,6vw,64px)">Dott. Zivago</p>
+  <h1>Termini d'uso</h1>
+  <p class="updated">Ultimo aggiornamento: <strong>7 dicembre 2026</strong></p>
+
+  <h2>1. Che cos'è Dott. Zivago</h2>
+  <div class="box">
+    <p>Dott. Zivago tiene in ordine i farmaci di casa: cosa hai, dove si trova, quando scade. <strong>Dott. Zivago non dà consigli medici</strong>: riporta il foglio illustrativo ufficiale, che va sempre letto e verificato con attenzione. <strong>Controlla sempre che sia il foglio della confezione che hai in mano.</strong> Nel dubbio chiedi al medico o al farmacista. Mostra che cosa dicono i fogli illustrativi e le confezioni dei prodotti che hai in casa, ma non dice che cosa prendere, non dice se un farmaco va bene per te o per un bambino, non calcola dosi e non sostituisce il medico o il farmacista. Prima dell'uso leggi sempre il foglio illustrativo. In un'emergenza chiama il 112 o il 118; per un'ingestione accidentale, un Centro Antiveleni.</p>
+    <p>Questi termini valgono per l'app Dott. Zivago per iPhone, di bottega01. Usandola li accetti.</p>
+  </div>
+
+  <h2>2. Le informazioni</h2>
+  <p>Il catalogo dei medicinali e i fogli illustrativi li rende disponibili AIFA (Agenzia Italiana del Farmaco); i dati del catalogo sono sotto licenza CC BY 4.0. Possono essere incompleti o non aggiornati. La lettura automatica di codici, scadenze e testi può sbagliare: controlla sempre la scatola. Fanno fede la confezione e il suo foglio illustrativo.</p>
+  <p>Il foglio che l'app scarica da AIFA è quello del codice AIC della confezione salvata, con la sua forma e il suo dosaggio; se l'app non è sicura, non lo mostra. Prima di usare un medicinale controlla tu che nome, dosaggio e forma del foglio siano quelli della scatola che hai in mano. Se non corrispondono, usa il foglio nella confezione e scrivici.</p>
+  <p>Chiedi cerca nei fogli illustrativi e sulle confezioni dei prodotti che hai in casa, e può non trovare una risposta o sbagliare. Le domande scritte liberamente richiedono Apple Intelligence.</p>
+
+  <h2>3. Bambini</h2>
+  <p>La sezione Bambini raccoglie le confezioni dei più piccoli, con l'età di ogni bambino e la frase del foglio illustrativo su età o peso. L'app non dice mai se un farmaco va bene per un bambino e non calcola dosi: il confronto lo fai tu, con il foglio o con il pediatra.</p>
+
+  <h2>4. Dott. Zivago Pro</h2>
+  <p>Gratis restano fino a 10 confezioni in casa (quelle finite o eliminate non contano), con la scheda completa, il foglio illustrativo, le scadenze nell'app e la ricerca.</p>
+  <p>Con Dott. Zivago Pro: confezioni senza limite, avvisi prima della scadenza, armadietto condiviso con la famiglia, Bambini, Chiedi, Da comprare con la lista da mandare, Le tue farmacie e il messaggio su WhatsApp, posizioni, scatole con il codice QR e stampa, la foto del prodotto nella scheda.</p>
+  <ul>
+    <li><strong>Abbonamento annuale</strong> con rinnovo automatico. Il prezzo è quello che l'app mostra prima che ti abboni.</li>
+    <li><strong>Prova gratuita di 14 giorni</strong>: è un'offerta introduttiva di Apple, e Apple decide se il tuo Apple Account può averla. Se annulli almeno 24 ore prima della fine della prova non paghi niente.</li>
+    <li><strong>Rinnovo e annullamento</strong>: l'abbonamento si rinnova da solo ogni anno, salvo che tu lo annulli da Impostazioni › il tuo nome › Abbonamenti almeno 24 ore prima del rinnovo. Pro resta attivo fino alla fine del periodo già pagato.</li>
+    <li><strong>In famiglia</strong>: Pro vale per tutta la famiglia, fino a 6 persone, quando chi si è abbonato ha attivo «Condividi con la famiglia» per Dott. Zivago Pro (sul suo iPhone: Impostazioni › il suo nome › Abbonamenti).</li>
+    <li><strong>Pagamenti, rinnovi e rimborsi</strong> li gestisce Apple, con il tuo Apple Account.</li>
+    <li><strong>Quando Pro finisce</strong> non si cancella niente: confezioni e schede restano, con il foglio illustrativo e le scadenze. Non arrivano più gli avvisi, l'armadietto condiviso si ferma (ogni iPhone tiene la sua copia) e non si aggiungono confezioni oltre la decima. Bambini, Chiedi, posizioni e Da comprare restano salvati e si riaprono con Pro.</li>
+  </ul>
+
+  <h2>5. Uso corretto</h2>
+  <p>Invita nell'armadietto condiviso solo persone di cui ti fidi: vedono e possono modificare tutto l'armadietto. Anche loro devono avere Pro; chi fa parte del tuo gruppo «In famiglia» lo ha già. I messaggi alla farmacia li mandi tu, da WhatsApp: Dott. Zivago non ordina e non compra niente. Usa l'app per scopi personali e leciti, e non cercare di aggirarne i limiti.</p>
+
+  <h2>6. Disponibilità</h2>
+  <p>Il download del catalogo e dei fogli illustrativi, l'armadietto condiviso e l'abbonamento richiedono una connessione a Internet. AIFA può non avere il foglio di un prodotto: puoi importarlo da un file o fotografare quello di carta.</p>
+
+  <h2>7. Proprietà</h2>
+  <p>L'app e i suoi contenuti sono nostri. I fogli illustrativi e i dati del catalogo li rende disponibili AIFA. Le tue foto e i tuoi dati sono tuoi.</p>
+
+  <h2>8. Responsabilità</h2>
+  <p>Nei limiti consentiti dalla legge, non rispondiamo dei danni indiretti derivanti dall'uso dell'app. Restano i tuoi diritti di consumatore.</p>
+
+  <h2>9. Servizi di altri</h2>
+  <p>L'app si appoggia ad Apple (App Store, iCloud, Apple Intelligence e Private Cloud Compute) e ad AIFA (catalogo e fogli illustrativi). WhatsApp, Messaggi e Mail li apri tu, con le loro regole.</p>
+
+  <h2>10. Legge</h2>
+  <p>Questi termini sono regolati dalla legge italiana. Se sei un consumatore, restano i diritti che ti dà la legge del tuo paese, e il foro competente è quello del luogo in cui vivi.</p>
+
+  <h2>11. Modifiche</h2>
+  <p>Se questi termini cambiano, aggiorniamo la data in alto.</p>
+
+  <h2>12. Contatti</h2>
+  <p>bottega01 — <a href="mailto:privacy@bottega01.com">privacy@bottega01.com</a></p>
+  <footer class="foot">
+    <span>© 2026 bottega01</span>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms-of-service.html">Termini</a>
+      <a href="support.html">Supporto</a>
+      <a href="https://www.bottega01.com/">bottega01.com</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>

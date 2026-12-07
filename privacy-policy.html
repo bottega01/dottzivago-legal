@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa privacy — Dott. Zivago</title>
+<meta name="description" content="Informativa privacy di Dott. Zivago, un'app di bottega01.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.bottega01.com/dottzivago-legal/privacy-policy.html">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<style>
+  /* --------------------------------------------------------------
+     VARIABILI DELL'APP — generate da themes.json con build.py.
+     Non modificare qui: cambia themes.json e rigenera.
+     -------------------------------------------------------------- */
+  :root{
+    --accent:#1D6F55;
+    --ink:#12302B;
+    --paper:#F6F2EA;
+    --muted:#586863;
+    --line:rgba(18,48,43,.18);
+    --tint:rgba(18,48,43,.045);
+    --link-line:rgba(29,111,85,.35);
+  }
+
+  /* Caratteri serviti dal sito: stesso dominio, un file per tutte le app. */
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2")}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  /* Testo che segue le dimensioni scelte in iOS (anche nel browser dell'app):
+     la radice prende il corpo di sistema, tutto il resto è in rem. */
+  html{font-size:17px;-webkit-text-size-adjust:100%}
+  @supports (font:-apple-system-body){html{font:-apple-system-body}}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+    font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word}
+  .wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,72px) clamp(20px,5vw,32px) 96px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding-bottom:22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .brand{font-weight:600;font-size:.88rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+  .brand sup{color:var(--accent);font-size:.62em;font-weight:500;vertical-align:super}
+  .doc{font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--muted)}
+
+  h1{font-size:max(1.3rem,clamp(30px,5.5vw,46px));hyphens:auto;line-height:1.08;letter-spacing:-.03em;
+    font-weight:600;margin:clamp(38px,6vw,64px) 0 10px}
+  .app{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--accent)}
+  .updated{color:var(--muted);font-size:.82rem;margin-top:14px;
+    padding-bottom:clamp(28px,4vw,44px);border-bottom:1px solid var(--line)}
+
+  h2{font-size:1.18rem;hyphens:auto;font-weight:600;letter-spacing:-.015em;
+    margin:clamp(34px,4.5vw,52px) 0 12px;scroll-margin-top:24px}
+  h3{font-size:1.06rem;font-weight:600;margin:26px 0 8px}
+  p{margin:0 0 14px;max-width:66ch}
+  ul,ol{margin:0 0 16px;padding-left:22px;max-width:66ch}
+  li{margin-bottom:7px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--link-line)}
+  a:hover{border-bottom-color:var(--accent)}
+  strong{font-weight:600}
+
+  .box{background:var(--tint);border-left:2px solid var(--accent);
+    padding:18px 20px;margin:24px 0}
+  .box p:last-child{margin-bottom:0}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.88rem}
+  th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;font-size:.76rem;letter-spacing:.02em}
+
+  .foot{margin-top:clamp(48px,7vw,80px);padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:.76rem;color:var(--muted)}
+  .foot a{color:var(--muted);border-bottom-color:var(--line)}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+
+  @media print{body{background:#fff} .top,.foot nav{display:none}}
+
+  /* Segnaposto ancora da compilare: evidenziati, e una pagina che li contiene
+     non è pubblicabile (build.py lo segnala). */
+  .ph{background:#FFF1B8;color:#171715;padding:0 3px;border-radius:2px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="https://www.bottega01.com/">bottega<sup>01</sup></a>
+    <span class="doc">Informativa privacy</span>
+  </header>
+
+  <p class="app" style="margin-top:clamp(38px,6vw,64px)">Dott. Zivago</p>
+  <h1>Informativa privacy</h1>
+  <p class="updated">Ultimo aggiornamento: <strong>7 dicembre 2026</strong></p>
+
+  <h2>1. In breve</h2>
+  <div class="box">
+    <p>Dott. Zivago non ha account, pubblicità né tracciamento, e non ha un server nostro. I tuoi farmaci restano sul tuo iPhone e, se attivi l'armadietto condiviso, in iCloud, solo per le persone che inviti. Noi non riceviamo i tuoi farmaci né altri dati dell'armadietto. Dal telefono partono solo le richieste della sezione 4 e quello che mandi tu (sezione 7).</p>
+  </div>
+
+  <h2>2. Che cosa resta sul tuo iPhone</h2>
+  <p>L'armadietto: prodotti e confezioni, scadenze, lotti, quantità, posizioni, note, fogli illustrativi, foto dei prodotti e dei posti, i bambini, le tue farmacie, la lista Da comprare e le impostazioni. Sta nella cartella dell'app, con la protezione dei file di iOS, e come i dati di ogni app entra nei backup dell'iPhone.</p>
+  <p>L'elenco dei farmaci di casa può dire qualcosa sulla salute tua e della tua famiglia. Per questo non lo riceviamo, non lo analizziamo e non lo vendiamo.</p>
+  <ul>
+    <li><strong>Ricerca dell'iPhone</strong>: con «Farmaci nella ricerca dell'iPhone» acceso, come all'inizio, nome, principio attivo e stato di ogni confezione (e il posto, con Dott. Zivago Pro) entrano nell'indice di ricerca del telefono. L'indice resta sul telefono ed è cifrato quando l'iPhone è bloccato; spegnendo l'interruttore si svuota.</li>
+    <li><strong>Avvisi di scadenza</strong>: sono notifiche programmate sul telefono. Il nome del farmaco compare nell'avviso, anche a telefono bloccato, solo se accendi «Nome del farmaco nell'avviso».</li>
+    <li><strong>Le domande a Chiedi</strong>: domande e risposte restano solo su questo iPhone, finché non le elimini. Non entrano nei backup dell'iPhone, nell'armadietto condiviso né nel backup che esporti.</li>
+  </ul>
+
+  <h2>3. Fotocamera, foto e rubrica</h2>
+  <ul>
+    <li><strong>Fotocamera</strong>: legge codici, scadenza e nome sulla scatola. Le foto si leggono sul telefono, non partono e non si salvano, tranne quelle che diventano la foto del prodotto: con Dott. Zivago Pro, la foto del fronte della scatola o quella che scatti dalla scheda. Si salvano ridotte.</li>
+    <li><strong>Galleria</strong>: l'app vede solo la foto che scegli. Una foto per leggere un codice non si salva; la foto di un posto, in Posizioni, si salva ridotta.</li>
+    <li><strong>Foglio illustrativo di carta</strong>: le pagine che fotografi diventano un PDF salvato nell'app, come un PDF che importi da un file.</li>
+    <li><strong>Rubrica</strong>: «Scegli dalla rubrica» apre la rubrica di iOS. L'app riceve solo il contatto che scegli e ne tiene il nome e il numero. Non chiede l'accesso alla rubrica e non la legge.</li>
+  </ul>
+
+  <h2>4. Che cosa parte dal telefono</h2>
+  <ul>
+    <li><strong>Ad AIFA</strong> (Agenzia Italiana del Farmaco): circa una volta alla settimana, o quando tocchi «Aggiorna», il download del catalogo pubblico dei medicinali; per ogni prodotto che salvi con un codice AIFA, la richiesta del suo foglio illustrativo. AIFA riceve la richiesta di quel foglio e l'indirizzo IP del telefono, con le sue regole. Se AIFA rimanda all'Agenzia europea per i medicinali (EMA), la richiesta arriva lì.</li>
+    <li><strong>A bottega01.com e ad Apple, per gli aggiornamenti</strong>: quando apri l'app o ci torni, al massimo una volta ogni 24 ore, l'app legge la versione minima su bottega01.com e la versione pubblicata sull'App Store, per sapere se c'è un aggiornamento da installare. Ad Apple vanno il codice dell'app e il paese dell'App Store; a bottega01.com nessun dato dell'app. Il sito bottega01.com è ospitato da GitHub, una società degli Stati Uniti, che come ogni sito vede l'indirizzo IP; noi non teniamo registri delle visite.</li>
+    <li><strong>Ad Apple, per una domanda a Chiedi</strong>: solo la frase della domanda, nei casi della sezione 6.</li>
+    <li><strong>A iCloud</strong>, solo se attivi l'armadietto condiviso: sezione 5.</li>
+    <li><strong>All'App Store</strong>: abbonamento, rinnovi e ripristino degli acquisti.</li>
+  </ul>
+  <p>Con le richieste ad AIFA e con quelle per gli aggiornamenti partono anche i dati tecnici di ogni collegamento: indirizzo IP, versione dell'app e del sistema, lingua.</p>
+
+  <h2>5. iCloud e l'armadietto condiviso</h2>
+  <p>Con Dott. Zivago Pro puoi condividere l'armadietto con la famiglia. Solo se lo attivi tu, passano da iCloud:</p>
+  <ul>
+    <li>l'armadietto senza le impostazioni: prodotti e confezioni, scadenze, posizioni, note, la lista Da comprare, le confezioni eliminate di recente, le tue farmacie (nome e numero WhatsApp), i bambini (nome, data di nascita, colore) e di chi è ogni confezione;</li>
+    <li>i fogli illustrativi, le foto dei prodotti e le foto dei posti.</li>
+  </ul>
+  <p>L'armadietto condiviso sta nell'iCloud di chi lo crea. Lo vedono e lo modificano solo le persone che invita, ciascuna con il proprio account iCloud, e iCloud avvisa gli altri iPhone quando qualcosa cambia. I dati in iCloud li tratta Apple, con le sue regole; noi non possiamo leggerli.</p>
+
+  <h2>6. Chiedi e l'intelligenza artificiale</h2>
+  <p>Chiedi, con Dott. Zivago Pro, cerca nei fogli illustrativi e sulle confezioni dei prodotti che hai in casa. Le risposte si costruiscono sul telefono, dal tuo armadietto, e i fogli illustrativi si leggono sul telefono.</p>
+  <p>Quando l'app non riconosce da sola le parole di una domanda, per esempio come descrivi un disturbo, le fa tradurre ad Apple Intelligence nelle parole dei fogli illustrativi. Con «IA dell'iPhone e IA nel cloud di Apple», la scelta iniziale, la frase che scrivi (per esempio «pancia gonfia») può andare ai server di Apple, Private Cloud Compute, e nient'altro: l'app non aggiunge i farmaci che hai in casa né altri dati dell'armadietto. Apple ha progettato questi server perché i dati servano solo a elaborare la richiesta: Apple non può accedervi né archiviarli. Con «IA dell'iPhone» la domanda non lascia il telefono; con «Senza IA» nessun modello la legge. Si sceglie nelle Impostazioni di Dott. Zivago, alla voce Intelligenza artificiale.</p>
+
+  <h2>7. Servizi che apri tu</h2>
+  <p>«Chiedi alla farmacia» apre WhatsApp con il numero della farmacia e il messaggio già scritto; «Manda la lista» prepara un messaggio o una mail; il PDF della stampa lo condividi dove vuoi. Li mandi tu, e da lì li trattano WhatsApp, Messaggi o Mail, con le loro regole.</p>
+  <p>Supporto, Termini, Privacy e «Chi ha fatto Dott. Zivago» si aprono in un browser dentro l'app; «Vota l'app» apre l'App Store. Quei siti ricevono i dati di ogni visita, con le loro regole.</p>
+
+  <h2>8. Dove sono i dati e per quanto</h2>
+  <table>
+    <tr><th>Che cosa</th><th>Dove</th><th>Per quanto</th></tr>
+    <tr><td>L'armadietto, con fogli illustrativi e foto</td><td>Il tuo iPhone, anche nei suoi backup</td><td>Finché non lo cancelli o non cancelli l'app</td></tr>
+    <tr><td>Le confezioni e le farmacie eliminate</td><td>«Eliminati di recente», sul telefono e, se c'è, nell'armadietto condiviso</td><td>30 giorni, poi si cancellano da sole</td></tr>
+    <tr><td>L'armadietto condiviso</td><td>L'iCloud di chi lo ha creato</td><td>Finché chi lo ha creato non lo cancella da iCloud: l'app non lo cancella</td></tr>
+    <tr><td>L'indice della ricerca dell'iPhone</td><td>Il tuo iPhone</td><td>Finché l'interruttore è acceso</td></tr>
+    <tr><td>Le domande a Chiedi, con le risposte</td><td>Solo questo iPhone, fuori dai backup</td><td>Finché non le elimini</td></tr>
+    <tr><td>La frase di una domanda mandata al cloud di Apple</td><td>Private Cloud Compute di Apple</td><td>Il tempo di rispondere: Apple non la archivia</td></tr>
+    <tr><td>Le richieste ad AIFA, a bottega01.com e all'App Store</td><td>I loro server</td><td>Secondo le loro regole; noi non teniamo nulla</td></tr>
+  </table>
+
+  <h2>9. Acquisti</h2>
+  <p>Pagamenti, rinnovi e rimborsi li gestisce Apple. L'abbonamento si verifica sul telefono. Noi non vediamo il tuo nome né la tua carta.</p>
+
+  <h2>10. Rapporti sugli arresti anomali</h2>
+  <p>Se nelle Impostazioni di iOS scegli di condividere i dati di analisi con gli sviluppatori di app, Apple può mandarci i rapporti sugli arresti anomali. Li usiamo solo per correggere i problemi.</p>
+
+  <h2>11. I tuoi diritti</h2>
+  <p>I dati li gestisci tu, nell'app: modifichi o elimini confezioni, foto, bambini, farmacie e domande a Chiedi; spegni la ricerca dell'iPhone; scegli come usare l'intelligenza artificiale; disattivi l'armadietto condiviso su questo iPhone, e chi lo ha creato può togliere le persone invitate. Noi non abbiamo i tuoi dati, quindi non possiamo mostrarli, correggerli o cancellarli su richiesta. Puoi rivolgerti all'autorità per la protezione dei dati del tuo paese (in Italia il Garante per la protezione dei dati personali) e scriverci per qualsiasi cosa.</p>
+
+  <h2>12. Modifiche</h2>
+  <p>Se questa informativa cambia, aggiorniamo la data in alto.</p>
+
+  <h2>13. Contatti</h2>
+  <p>bottega01 — <a href="mailto:privacy@bottega01.com">privacy@bottega01.com</a></p>
+  <footer class="foot">
+    <span>© 2026 bottega01</span>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms-of-service.html">Termini</a>
+      <a href="support.html">Supporto</a>
+      <a href="https://www.bottega01.com/">bottega01.com</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
