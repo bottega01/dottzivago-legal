@@ -113,7 +113,8 @@
   <ul>
     <li><strong>Ricerca dell'iPhone</strong>: con «Farmaci nella ricerca dell'iPhone» acceso, come all'inizio, nome, principio attivo e stato di ogni confezione (e il posto, con Dott. Zivago Pro) entrano nell'indice di ricerca del telefono. L'indice resta sul telefono ed è cifrato quando l'iPhone è bloccato; spegnendo l'interruttore si svuota.</li>
     <li><strong>Avvisi di scadenza</strong>: sono notifiche programmate sul telefono. Il nome del farmaco compare nell'avviso, anche a telefono bloccato, solo se accendi «Nome del farmaco nell'avviso».</li>
-    <li><strong>Le domande a Chiedi</strong>: domande e risposte restano solo su questo iPhone, finché non le elimini. Non entrano nei backup dell'iPhone, nell'armadietto condiviso né nel backup che esporti.</li>
+    <li><strong>Le domande a Chiedi</strong>: domande e risposte restano solo su questo iPhone, finché non le elimini. Non entrano nei backup dell'iPhone né nell'armadietto condiviso.</li>
+    <li><strong>L'avvertenza sui fogli illustrativi</strong>: la data in cui l'hai accettata e la versione del testo restano solo su questo iPhone, fuori dai backup.</li>
   </ul>
 
   <h2>3. Fotocamera, foto e rubrica</h2>
@@ -128,6 +129,7 @@
   <ul>
     <li><strong>Ad AIFA</strong> (Agenzia Italiana del Farmaco): circa una volta alla settimana, o quando tocchi «Aggiorna», il download del catalogo pubblico dei medicinali; per ogni prodotto che salvi con un codice AIFA, la richiesta del suo foglio illustrativo. AIFA riceve la richiesta di quel foglio e l'indirizzo IP del telefono, con le sue regole. Se AIFA rimanda all'Agenzia europea per i medicinali (EMA), la richiesta arriva lì.</li>
     <li><strong>A bottega01.com e ad Apple, per gli aggiornamenti</strong>: quando apri l'app o ci torni, al massimo una volta ogni 24 ore, l'app legge la versione minima su bottega01.com e la versione pubblicata sull'App Store, per sapere se c'è un aggiornamento da installare. Ad Apple vanno il codice dell'app e il paese dell'App Store; a bottega01.com nessun dato dell'app. Il sito bottega01.com è ospitato da GitHub, una società degli Stati Uniti, che come ogni sito vede l'indirizzo IP; noi non teniamo registri delle visite.</li>
+    <li><strong>Ad Apple, per le notifiche silenziose</strong>: a ogni avvio l'app si registra al servizio di notifiche di Apple, che serve all'armadietto condiviso per sapere quando qualcosa cambia. Non mostra niente e non chiede permessi.</li>
     <li><strong>Ad Apple, per una domanda a Chiedi</strong>: solo la frase della domanda, nei casi della sezione 6.</li>
     <li><strong>A iCloud</strong>, solo se attivi l'armadietto condiviso: sezione 5.</li>
     <li><strong>All'App Store</strong>: abbonamento, rinnovi e ripristino degli acquisti.</li>
@@ -144,10 +146,10 @@
 
   <h2>6. Chiedi e l'intelligenza artificiale</h2>
   <p>Chiedi, con Dott. Zivago Pro, cerca nei fogli illustrativi e sulle confezioni dei prodotti che hai in casa. Le risposte si costruiscono sul telefono, dal tuo armadietto, e i fogli illustrativi si leggono sul telefono.</p>
-  <p>Quando l'app non riconosce da sola le parole di una domanda, per esempio come descrivi un disturbo, le fa tradurre ad Apple Intelligence nelle parole dei fogli illustrativi. Con «IA dell'iPhone e IA nel cloud di Apple», la scelta iniziale, la frase che scrivi (per esempio «pancia gonfia») può andare ai server di Apple, Private Cloud Compute, e nient'altro: l'app non aggiunge i farmaci che hai in casa né altri dati dell'armadietto. Apple ha progettato questi server perché i dati servano solo a elaborare la richiesta: Apple non può accedervi né archiviarli. Con «IA dell'iPhone» la domanda non lascia il telefono; con «Senza IA» nessun modello la legge. Si sceglie nelle Impostazioni di Dott. Zivago, alla voce Intelligenza artificiale.</p>
+  <p>Quando l'app non riconosce da sola le parole di una domanda, per esempio come descrivi un disturbo, le fa tradurre ad Apple Intelligence nelle parole dei fogli illustrativi. Con «IA dell'iPhone e IA nel cloud di Apple», la scelta iniziale, la frase che scrivi può andare ai server di Apple, Private Cloud Compute, e nient'altro: l'app non aggiunge i farmaci che hai in casa né altri dati dell'armadietto. Apple ha progettato questi server perché i dati servano solo a elaborare la richiesta: Apple non può accedervi né archiviarli. Con «IA dell'iPhone» la domanda non lascia il telefono; con «Senza IA» nessun modello la legge. Si sceglie nelle Impostazioni di Dott. Zivago, alla voce Intelligenza artificiale.</p>
 
   <h2>7. Servizi che apri tu</h2>
-  <p>«Chiedi alla farmacia» apre WhatsApp con il numero della farmacia e il messaggio già scritto; «Manda la lista» prepara un messaggio o una mail; il PDF della stampa lo condividi dove vuoi. Li mandi tu, e da lì li trattano WhatsApp, Messaggi o Mail, con le loro regole.</p>
+  <p>«Chiedi alla farmacia» apre WhatsApp con il numero della farmacia e il messaggio già scritto (se WhatsApp non c'è, si apre la sua pagina wa.me nel browser, che riceve numero e messaggio); «Manda la lista» prepara un messaggio o una mail; il PDF della stampa lo condividi dove vuoi. Li mandi tu, e da lì li trattano WhatsApp, Messaggi o Mail, con le loro regole.</p>
   <p>Supporto, Termini, Privacy e «Chi ha fatto Dott. Zivago» si aprono in un browser dentro l'app; «Vota l'app» apre l'App Store. Quei siti ricevono i dati di ogni visita, con le loro regole.</p>
 
   <h2>8. Dove sono i dati e per quanto</h2>
@@ -155,6 +157,7 @@
     <tr><th>Che cosa</th><th>Dove</th><th>Per quanto</th></tr>
     <tr><td>L'armadietto, con fogli illustrativi e foto</td><td>Il tuo iPhone, anche nei suoi backup</td><td>Finché non lo cancelli o non cancelli l'app</td></tr>
     <tr><td>Le confezioni e le farmacie eliminate</td><td>«Eliminati di recente», sul telefono e, se c'è, nell'armadietto condiviso</td><td>30 giorni, poi si cancellano da sole</td></tr>
+    <tr><td>I prodotti, con fogli illustrativi, citazioni e foto, anche senza più confezioni</td><td>Il tuo iPhone e, se c'è, l'armadietto condiviso</td><td>Finché non cancelli l'app; nell'armadietto condiviso, finché chi lo ha creato non lo cancella da iCloud</td></tr>
     <tr><td>L'armadietto condiviso</td><td>L'iCloud di chi lo ha creato</td><td>Finché chi lo ha creato non lo cancella da iCloud: l'app non lo cancella</td></tr>
     <tr><td>L'indice della ricerca dell'iPhone</td><td>Il tuo iPhone</td><td>Finché l'interruttore è acceso</td></tr>
     <tr><td>Le domande a Chiedi, con le risposte</td><td>Solo questo iPhone, fuori dai backup</td><td>Finché non le elimini</td></tr>
